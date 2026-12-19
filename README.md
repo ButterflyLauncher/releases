@@ -2,7 +2,7 @@
 The Butterfly Launcher allows you to download, play & host your own games of old Fortnite!
 
 ## ⬇️Download
-Latest Version: https://github.com/RealProHenis/ButterflyLauncher/raw/main/ButterflyLauncher_Latest.zip<br>
+Latest Version: https://github.com/ButterflyLauncher/releases/raw/main/ButterflyLauncher_Latest.zip<br>
 
 ## ⭐Features
 • **Launch many old versions of Fortnite** *(not all versions supported)* <br>
